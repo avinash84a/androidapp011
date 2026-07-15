@@ -1,0 +1,6 @@
+{
+  "name": "AuraCore",
+  "description": "Secure Enterprise Node",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
